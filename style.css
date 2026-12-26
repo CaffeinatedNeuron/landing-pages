@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Roboto;
+}
+
+.header{
+    background-color: #1F2937;
+    display: flex;
+    flex: 1;
+}
+.logo{
+    color: #f9faf8;
+    font-size: 24px;
+    margin: 20px;
+}
+a {
+    text-decoration: none;
+    color: #f9faf8;
+    margin: 20px;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.links{
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+}
+
+.first{
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f9faf8;
+}
+
+.content{
+    margin: 20px;
+    width: 400px;
+    padding: 20px;
+}
+
+.image{
+    margin: 10px;
+}
+
+button {
+    background-color: rgb(36, 136, 229);
+    color: #f9faf8;
+    border-radius: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-color: white;
+}
+
+.second{
+    background-color: #f9faf8;
+    margin-bottom: 50px;
+}
+
+.images{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 10px;
+}
+
+figcaption {
+    color: gray;
+    width: 150px;
+}
+
+.ff{
+    border-radius: 10px;
+    border-color: rgb(36, 136, 229) 10px solid;
+}
+
+.baby{
+    margin: 10px;
+}
+
+.hh{
+display: flex;
+justify-content: center;
+align-content: center;
+margin: 20px;
+}
+
+.third{
+    padding: 40px;
+    background-color: #e5e7eb;;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.ev{
+font-size: 36px;
+color: #1F2937;
+font-weight: 300;
+font-style: italic;
+margin: 10px;
+align-self: center;
+padding: 10px;
+}
+
+.dv{
+margin: 10px;
+padding-left: 700px;
+}
+
+.fourth{
+    background-color: rgb(36, 136, 229);
+    display: flex;
+    margin: 100px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #f9faf8;
+    border-radius: 10px;
+}
+
+.ye{
+    margin: 20px;
+}
+
+.yo{
+margin: 50px;
+}
+
+.footer{
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;color: #f9faf8;
+}
